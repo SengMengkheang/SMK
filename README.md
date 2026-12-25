@@ -1,8 +1,7 @@
 # Seng Mengkheang
 
 ## About me
-I am a university student studying at Cambodia Academy of Digital Technology (CADT). Right now, I am a student studying digital literacy and AI tools at Cambodia Academy of Digital Technology (CADT), building practical habits for verifiable research and documentation.
-
+I am a university student studying at Cambodia Academy of Digital Technology (CADT). Right now, I am a student studying digital literacy and AI tools.
 ## What I learned
 - **Information Literacy Essentials:** Finding reliable sources and checking whether information is accurate.
 - **Research, Citation & Digital Ethics:** Giving proper credit to sources and using digital content responsibly.
